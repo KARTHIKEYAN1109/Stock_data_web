@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+python-multipart
+yfinance==0.2.38
+pandas
+numpy
+torch
+scikit-learn
+joblib
+transformers
+nltk
+requests
+sqlalchemy
+pyjwt
+matplotlib
+gradio
+huggingface-hub==0.23.5

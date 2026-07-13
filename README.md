@@ -114,5 +114,5 @@ The proposed hybrid architecture (**BiLSTM + MTRAN + TCN**) achieved the highest
 ---
 
 ### Author
-**Arunkumar D** 
+**KARTHIKEYAN J** 
 ```
